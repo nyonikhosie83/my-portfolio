@@ -163,7 +163,11 @@ body.dark .card {
     margin-left: 10px;
 }
 
-
+.github-btn {
+    background: #24292e;
+    color: white;
+    margin-left: 10px;
+}
 
 #typing::after {
   content: "|";
