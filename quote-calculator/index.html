@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <h1>Get Your Quote</h1>
+<p>Choose a service and we will calculate your price.</p>
+ <label for="service">Choose a service:</label>
+<select id="service">
+  <option value="350">House Cleaning - R350</option>
+  <option value="250">Garden Service - R250</option>
+  <option value="500">Painting - R500</option>
+</select>
+<label for="quantity">How many rooms / hours?</label>
+<input type="number" id="quantity" value="1" min="1">
+<button id="calculateBtn">Calculate</button>
+<p id="result"></p>
+<script src="script.js"></script>
+</body>
+</html>
