@@ -22,7 +22,7 @@
 
    <section id="about">
     <h2>About Me</h2>
-    <p>Hi! i'm Khosie. I'm a Web Developer . I love turning ideas into beautiful,working pages</p>
+    <p>Hi, I'm Khosie, a web developer and Computer Science student at IYC Technical College (N4 completed). I build clean, working websites and JavaScript tools for local businesses.</p>
    </section>
 
     <section id="projects">
@@ -30,21 +30,31 @@
      <div class="card">
           <h3>TR Panel Beaters</h3>
           <p>A business website for a panel beating company. Services, contact and booking info.</p>
+          <p><strong>Stack:</strong> HTML, CSS, JavaScript. Built to help customers find services and book easily.</p>
     <a href="https://icy-paper-c52a.nyonikhosie83.workers.dev" target="_blank" class="btn">View Live Project</a>
         </div>
      <div class="card">
           <h3>My Portfolio</h3>
           <p>This Website! Built with HTML, CSS and JavaScript.</p>
+          <p><strong>Stack:</strong> HTML, CSS, JavaScript, GitHub, Cloudflare Workers. Repo: github.com/nyonikhosie83/my-portfolio</p>
      </div>
      <div class="card">
        <h3>Quote Calculator</h3>
        <p>A JavaScript calculator that works out a service price based on quantity.</p>
+       <p><strong>Stack:</strong> HTML, CSS, JavaScript. Solves manual quoting by calculating prices instantly.</p>
        <a href="quote-calculator/index.html" target="_blank" class="btn">View Live Project</a>
      </div>
      <div class="card">
   <h3>To-Do List App</h3>
   <p>A JavaScript app to add, tick off and delete tasks. Tasks are saved with localStorage, so they stay after refreshing.</p>
+  <p><strong>Stack:</strong> HTML, CSS, JavaScript, localStorage. Solves losing tasks on refresh.</p>
   <a href="todo-app/index.html" target="_blank" class="btn">View Live Project</a>
+</div>
+<div class="card">
+  <h3>Weather App</h3>
+  <p>A live weather app that searches any city and shows temperature, conditions, wind and humidity.</p>
+  <p><strong>Stack:</strong> HTML, CSS, JavaScript, Open-Meteo API, GitHub, Cloudflare Pages. Uses fetch to get real-time data, no page refresh.</p>
+  <a href="https://weather-app-6st.pages.dev" target="_blank" class="btn">View Live Project</a>
 </div>
     </section>
 <section id="skills">
@@ -63,6 +73,12 @@
     <section id="contact">
         <h2>Contact Me</h2>
         <p>Want a website for your business? Let's talk!</p>
+        <form id="contactForm">
+  <input type="text" id="name" placeholder="Your name" required>
+  <input type="email" id="email" placeholder="Your email" required>
+  <textarea id="message" placeholder="Your message" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
         <a href="https://wa.me/27620556568? text=Hi Khosie! I saw your portfolio and i want a website" 
         target="_blank"><button>Chat on WhatsApp
        </button></a>
@@ -150,6 +166,16 @@ Links.forEach(link => {
     menuBtn.textContent = '≡';
   });
 });  
+</script>
+<script>
+  const form = document.getElementById("contactForm");
+
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();
+    const name = document.getElementById("name").value;
+    alert("Thank you " + name + ", your message has been received!");
+    form.reset();
+  });
 </script>
 </body>
 </html>
